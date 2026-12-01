@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0258-add-digits](https://github.com/madhu-kadkol/Daily-Leetcode-Challenge/tree/master/0258-add-digits) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/madhu-kadkol/Daily-Leetcode-Challenge/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/madhu-kadkol/Daily-Leetcode-Challenge/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [1201-ugly-number-iii](https://github.com/madhu-kadkol/Daily-Leetcode-Challenge/tree/master/1201-ugly-number-iii) |
 | [2409-count-days-spent-together](https://github.com/madhu-kadkol/Daily-Leetcode-Challenge/tree/master/2409-count-days-spent-together) |
 | [3360-stone-removal-game](https://github.com/madhu-kadkol/Daily-Leetcode-Challenge/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/madhu-kadkol/Daily-Leetcode-Challenge/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -21,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/madhu-kadkol/Daily-Leetcode-Challenge/tree/master/0258-add-digits) |
+| [1201-ugly-number-iii](https://github.com/madhu-kadkol/Daily-Leetcode-Challenge/tree/master/1201-ugly-number-iii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/madhu-kadkol/Daily-Leetcode-Challenge/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Array
 |  |
@@ -170,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/madhu-kadkol/Daily-Leetcode-Challenge/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/madhu-kadkol/Daily-Leetcode-Challenge/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [3934-smallest-unique-subarray](https://github.com/madhu-kadkol/Daily-Leetcode-Challenge/tree/master/3934-smallest-unique-subarray) |
 ## Stack
@@ -218,4 +221,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1357-apply-discount-every-n-orders](https://github.com/madhu-kadkol/Daily-Leetcode-Challenge/tree/master/1357-apply-discount-every-n-orders) |
+## Combinatorics
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/madhu-kadkol/Daily-Leetcode-Challenge/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/madhu-kadkol/Daily-Leetcode-Challenge/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/madhu-kadkol/Daily-Leetcode-Challenge/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/madhu-kadkol/Daily-Leetcode-Challenge/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/madhu-kadkol/Daily-Leetcode-Challenge/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
