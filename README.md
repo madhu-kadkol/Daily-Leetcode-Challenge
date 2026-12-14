@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1254-number-of-closed-islands](https://github.com/madhu-kadkol/Daily-Leetcode-Challenge/tree/master/1254-number-of-closed-islands) |
 | [1357-apply-discount-every-n-orders](https://github.com/madhu-kadkol/Daily-Leetcode-Challenge/tree/master/1357-apply-discount-every-n-orders) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/madhu-kadkol/Daily-Leetcode-Challenge/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/madhu-kadkol/Daily-Leetcode-Challenge/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/madhu-kadkol/Daily-Leetcode-Challenge/tree/master/2097-valid-arrangement-of-pairs) |
 | [2295-replace-elements-in-an-array](https://github.com/madhu-kadkol/Daily-Leetcode-Challenge/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/madhu-kadkol/Daily-Leetcode-Challenge/tree/master/2301-match-substring-after-replacement) |
@@ -105,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1254-number-of-closed-islands](https://github.com/madhu-kadkol/Daily-Leetcode-Challenge/tree/master/1254-number-of-closed-islands) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/madhu-kadkol/Daily-Leetcode-Challenge/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/madhu-kadkol/Daily-Leetcode-Challenge/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3665-twisted-mirror-path-count](https://github.com/madhu-kadkol/Daily-Leetcode-Challenge/tree/master/3665-twisted-mirror-path-count) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/madhu-kadkol/Daily-Leetcode-Challenge/tree/master/3882-minimum-xor-path-in-a-grid) |
@@ -112,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/madhu-kadkol/Daily-Leetcode-Challenge/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/madhu-kadkol/Daily-Leetcode-Challenge/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/madhu-kadkol/Daily-Leetcode-Challenge/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/madhu-kadkol/Daily-Leetcode-Challenge/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3665-twisted-mirror-path-count](https://github.com/madhu-kadkol/Daily-Leetcode-Challenge/tree/master/3665-twisted-mirror-path-count) |
