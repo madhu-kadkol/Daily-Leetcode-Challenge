@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1254-number-of-closed-islands](https://github.com/madhu-kadkol/Daily-Leetcode-Challenge/tree/master/1254-number-of-closed-islands) |
 | [1357-apply-discount-every-n-orders](https://github.com/madhu-kadkol/Daily-Leetcode-Challenge/tree/master/1357-apply-discount-every-n-orders) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/madhu-kadkol/Daily-Leetcode-Challenge/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1992-find-all-groups-of-farmland](https://github.com/madhu-kadkol/Daily-Leetcode-Challenge/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/madhu-kadkol/Daily-Leetcode-Challenge/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/madhu-kadkol/Daily-Leetcode-Challenge/tree/master/2097-valid-arrangement-of-pairs) |
 | [2295-replace-elements-in-an-array](https://github.com/madhu-kadkol/Daily-Leetcode-Challenge/tree/master/2295-replace-elements-in-an-array) |
@@ -84,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/madhu-kadkol/Daily-Leetcode-Challenge/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/madhu-kadkol/Daily-Leetcode-Challenge/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/madhu-kadkol/Daily-Leetcode-Challenge/tree/master/1254-number-of-closed-islands) |
+| [1992-find-all-groups-of-farmland](https://github.com/madhu-kadkol/Daily-Leetcode-Challenge/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/madhu-kadkol/Daily-Leetcode-Challenge/tree/master/2097-valid-arrangement-of-pairs) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/madhu-kadkol/Daily-Leetcode-Challenge/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/madhu-kadkol/Daily-Leetcode-Challenge/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -94,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/madhu-kadkol/Daily-Leetcode-Challenge/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/madhu-kadkol/Daily-Leetcode-Challenge/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/madhu-kadkol/Daily-Leetcode-Challenge/tree/master/1254-number-of-closed-islands) |
+| [1992-find-all-groups-of-farmland](https://github.com/madhu-kadkol/Daily-Leetcode-Challenge/tree/master/1992-find-all-groups-of-farmland) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/madhu-kadkol/Daily-Leetcode-Challenge/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Union-Find
 |  |
@@ -106,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1254-number-of-closed-islands](https://github.com/madhu-kadkol/Daily-Leetcode-Challenge/tree/master/1254-number-of-closed-islands) |
+| [1992-find-all-groups-of-farmland](https://github.com/madhu-kadkol/Daily-Leetcode-Challenge/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/madhu-kadkol/Daily-Leetcode-Challenge/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/madhu-kadkol/Daily-Leetcode-Challenge/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3665-twisted-mirror-path-count](https://github.com/madhu-kadkol/Daily-Leetcode-Challenge/tree/master/3665-twisted-mirror-path-count) |
